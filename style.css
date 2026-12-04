@@ -104,6 +104,7 @@ button {
 .info-container {
   margin: auto;
   max-width: 1280px;
+  color: #373737;
 }
 
 .info-heading {
@@ -134,4 +135,27 @@ button {
   border: 5px solid #719efe;
 }
 
+.quote-section {
+  background-color: #c6c6c6;
+}
+
+.quote-container {
+  max-width: 1280px;
+  margin: auto;
+  padding: 120px 280px;
+  color: #373737;
+  display: flex;
+  flex-direction: column;
+}
+
+.quote-text {
+  font-size: 32px;
+  font-weight: 300;
+}
+
+.quote-author {
+  font-size: 28px;
+  font-weight: 700;
+  align-self: flex-end;
+}
 
