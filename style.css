@@ -66,31 +66,69 @@ header h3 {
   /* max-width: 40%; */
 }
 
-.hero-left h1{
-    font-size: 48px;
+.hero-left h1 {
+  font-size: 48px;
 }
 
-.hero-right{
-    width: 100%;
-    /* max-width: 40%; */
-    
+.hero-right {
+  width: 100%;
+  /* max-width: 40%; */
 }
 
 .hero-image-container {
   width: 100%;
 }
 
-.hero-image-container img{
-    max-width: 100%;
+.hero-image-container img {
+  max-width: 100%;
 }
 
-button{
-    max-width: 25%;
-    padding: 8px 24px;
-    border-radius: 8px;
-    background-color: #3d76f1;
-    border: 0px;
-    color: #f9faf8;
-    font-weight: bold;
-    font-size: 15px;
+button {
+  max-width: 25%;
+  padding: 8px 24px;
+  border-radius: 8px;
+  background-color: #3d76f1;
+  border: 0px;
+  color: #f9faf8;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.info-section {
+  padding: 40px 0;
+  text-align: center;
+  /* display: flex;
+  justify-content: center; */
+  border: 10px solid #ff0000;
+}
+
+.info-container {
+  margin: auto;
+  max-width: 1280px;
+    border: 5px solid #1c00bc;
+}
+
+.info-heading {
+  max-width: 1280px;
+  text-align: center;
+}
+
+.info-heading > p {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.info-card-container {
+  display: flex;
+  max-width: 1280px;
+}
+
+.info-card-container > div {
+  width: 1280px;
+}
+
+.info-card-container img {
+  height: 200px;
+  width: 200px;
 }
